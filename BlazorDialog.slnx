@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DiaglogService/BlazorDialog.csproj" Id="3408bdd8-8948-4dc9-b018-29bef1f0451d" />
+  <Project Path="Example/Example.csproj" Id="d203ce75-f019-4c6b-b92e-2a155bd84d0b" />
+</Solution>

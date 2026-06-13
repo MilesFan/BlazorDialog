@@ -1,0 +1,21 @@
+﻿@implements IDisposable
+@inject IDialogService dialogService
+@dialogService.Render()
+@code {
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            dialogService.OnChange += OnChange;
+        }
+        await dialogService.ShowDialog();
+    }
+    private void OnChange(object? sender, EventArgs e)
+    {
+        StateHasChanged();
+    }
+    public void Dispose()
+    {
+        dialogService.OnChange -= OnChange;
+    }
+}
